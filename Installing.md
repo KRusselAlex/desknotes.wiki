@@ -14,6 +14,19 @@ sudo apt install ./DeskNotes_<version>_amd64.deb
   is installed. On a minimal system without a desktop, `apt` adds them automatically
   (about 130 MB to download) — those libraries are shared with other apps.
 
+## Other Linux distributions: AppImage
+
+Download `DeskNotes_<version>_amd64.AppImage` (about 80 MB, because it carries its own
+WebKitGTK), then:
+
+```bash
+chmod +x DeskNotes_<version>_amd64.AppImage
+./DeskNotes_<version>_amd64.AppImage
+```
+
+On Ubuntu 22.04 and later, AppImages need `sudo apt install libfuse2t64` first.
+On Ubuntu, prefer the `.deb`: it is much smaller and uses the system's WebKitGTK.
+
 You never need Rust, Node.js or developer packages to *use* DeskNotes.
 
 ## Running from source today
