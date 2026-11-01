@@ -1,14 +1,18 @@
 # Installing DeskNotes
 
-No release has been published yet. Packages arrive with Milestone 2.
+No release has been published yet. When it is, download `DeskNotes_<version>_amd64.deb`
+from the [releases page](https://github.com/KRusselAlex/desknotes/releases) and run:
 
-## Planned packages
+```bash
+sudo apt install ./DeskNotes_<version>_amd64.deb
+```
 
-| Package | Systems | What you do |
-|---|---|---|
-| `.deb` | Ubuntu, Debian | `sudo apt install ./DeskNotes_<version>_amd64.deb` — apt installs the libraries it needs (WebKitGTK, GTK) automatically |
-| AppImage | most Linux distributions | make the file executable and run it; nothing else to install |
-| Windows and macOS | later | only after they are built and tested on those systems |
+## How big is it?
+
+- DeskNotes itself: about **10 MB** installed (a 4.7 MB download).
+- It uses WebKitGTK and GTK. A normal Ubuntu desktop already has them, so nothing else
+  is installed. On a minimal system without a desktop, `apt` adds them automatically
+  (about 130 MB to download) — those libraries are shared with other apps.
 
 You never need Rust, Node.js or developer packages to *use* DeskNotes.
 
